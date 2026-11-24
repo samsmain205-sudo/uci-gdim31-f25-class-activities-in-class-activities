@@ -32,6 +32,15 @@ I believe the color is changing rapidly because of the collision method. In whic
 #### Notes
 1. Needed _speed variable and player transform both serialized to allow tuning. It needs at least 3 methods one being update, another to stop the chase, and another to start the chase. Update should make the bat move towards the player, while Start sets enabled to true and stop to false. 
 
+### W9
+- Breakdown: https://docs.google.com/drawings/d/1daxP7CnPmRKzXxTnv2pYLJuWIU2sRbkGUbbG39SUqpo/edit?usp=sharing
+- Did all of the UI and game controller, such as attributes and interactions. 
+
+#### Accomplishments:
+1. Created a breakdown to understand how the game will work
+2. Drew major game objects, components, UI, gameController, etc and how they all interact with each other.
+3. Improved bubble diagram based on Professor's example
+
 
 ## Open-Source Assets
 ### W1
