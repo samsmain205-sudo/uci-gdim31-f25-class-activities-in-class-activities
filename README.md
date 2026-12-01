@@ -1,3 +1,4 @@
+<img width="2469" height="1173" alt="GDIM 31 2D Final" src="https://github.com/user-attachments/assets/6e6aecfb-1280-4c26-acce-607ca344e156" />
 # in-class-activities
 ## Devlogs
 ### W1
@@ -41,6 +42,8 @@ I believe the color is changing rapidly because of the collision method. In whic
 2. Drew major game objects, components, UI, gameController, etc and how they all interact with each other.
 3. Improved bubble diagram based on Professor's example
 
+[GDIM 31 2D Final.pdf](https://github.com/user-attachments/files/35657402/GDIM.31.2D.Final.pdf)
+<img width="2469" height="1173" alt="GDIM 31 2D Final" src="https://github.com/user-attachments/assets/a77da106-dbe9-4c60-977d-86390e99941e" />
 
 ## Open-Source Assets
 ### W1
